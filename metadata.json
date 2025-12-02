@@ -1,0 +1,5 @@
+{
+  "name": "Aegis: Radar-Jammer Adversarial Sim",
+  "description": "A high-fidelity adversarial simulation platform demonstrating electromagnetic warfare dynamics between Ground Radars and Aerial Jammers. Features physics-based signal modeling, intelligent threat assessment, and multi-perspective visualization.",
+  "requestFramePermissions": []
+}
